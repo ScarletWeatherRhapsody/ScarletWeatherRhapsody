@@ -7,6 +7,7 @@
 <p align="center">Very normal about Project Moon, Touhou, Umamusume, Cookie Run, and a LOT of other stuff!!!</p>
 <p align="center">I AM A MINOR!!! if you are weird towards me you will. be instantly vaporized into a fine powder</p>
 <p align="center">On Pony Town, I am VERY bad at social interaction with people I don't know!!! If you are to interact with me, PLEASE be aware of that. For example, if you talk to me or whisper me I am likely to not respond, but I <i>will</i> see it!!!. Also, don't be scared to send me a friend request. You can, you don't have to ask me! Just know there is the extremely likely possibility of me declining it.</p>
+<h6><p align="center">also if you follow me on here I probably won't follow back..... out of fear of being quartered and drawn..... #sorry</p></h6>
 
 ![](https://komarev.com/ghpvc/?username=sephirahmalkuth&color=dc3044&label=Challengers&style=plastic)
 
