@@ -1,5 +1,3 @@
-<p align="center"><img src="https://i.ibb.co/VWSc0LyS/banner-2-tv.png"></p>
-
 <p align="center"><code style>"Yes, I know. It's unfortunate. Pitiful and sad. I do feel human emotions, thank you very much."</p>
   
 <p align="center">✦</p>
